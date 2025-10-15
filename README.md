@@ -1,16 +1,34 @@
 ## Hi there 👋
 
-<!--
-**80Bharathi/80Bharathi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Viji
 
-Here are some ideas to get you started:
+🎯 Aspiring Data Analyst | Passionate about turning data into insights  
+📍 Based in **New Zealand** | Open to opportunities across NZ (remote or on-site)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Skills
+- **Languages**: Python, SQL, Excel
+- **Libraries**: Pandas, NumPy, Matplotlib, Seaborn
+- **Tools**: Jupyter Notebook, Power BI, Tableau
+- **Other**: Data Cleaning, Exploratory Data Analysis (EDA), Dashboards
+
+## 📊 Featured Projects
+
+- 🧪 [MIT Data Analysis Project](https://github.com/80bharathi/mit-data-analysis-project)  
+  Performed in-depth data cleaning and analysis using Python and Excel. Extracted key business insights and visualized trends.
+
+- 📈 [Power BI Sales Dashboard](#)  
+  Created an interactive dashboard to analyze regional sales trends and KPIs.
+
+- 🗃️ [SQL Analysis on HR Data](#)  
+  Used SQL to explore employee attrition, identify high-performing teams, and generate business insights.
+
+## 💼 Connect with Me
+
+- [LinkedIn Profile](https://www.linkedin.com/in/vijayabharathi-natarajan-62561b169/)
+
+---
+
+## 🤝 I'm Currently...
+Seeking entry-level or junior roles in data analytics across New Zealand.  
+I bring curiosity, technical skills, and a drive to turn complex data into meaningful stories. Let’s connect!
+
